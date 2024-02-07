@@ -1,4 +1,4 @@
-Below is drawn by [asur4s](https://github.com/asur4s), https://github.com/rustdesk/rustdesk/issues/594#issuecomment-1138342668.
+Below is drawn by [asur4s](https://github.com/asur4s) but the account is closed, https://github.com/rustdesk/rustdesk/issues/594#issuecomment-1138342668.
 
 Rendizvous mediator implements client side of rendezvous protocol https://en.wikipedia.org/wiki/Rendezvous_protocol.
 
